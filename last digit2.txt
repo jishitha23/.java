@@ -1,0 +1,18 @@
+import java.io.*;
+import java.util.*;
+  public class Lastdigit
+{
+public static void main(String[] args)
+{
+  int num;
+scanner sc = new Scanner(System.in);
+system.out.println("Enter the number");
+num = sc.nextInt();
+int n1 = num%10;
+system.out.println("Last of digit of "+num+" is "+ n1);
+int n2 =((num/10)%10);
+system.out.println("second Last digit of "num+ "is"+n2);
+int sumofdigit = n1+n2;
+system.out.println("sum of last & second last digits is " +sumof digits);
+}
+}
